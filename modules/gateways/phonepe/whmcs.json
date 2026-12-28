@@ -1,0 +1,23 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "phonepe",
+  "license": "mit",
+  "category": "payments",
+  "description": {
+    "name": "PhonePe",
+    "tagline": "Accept UPI, cards and netbanking with PhonePe Payment Gateway.",
+    "short": "Accept UPI, cards and netbanking with PhonePe Payment Gateway.",
+    "long": "PhonePe Standard Checkout (v2) hosted page. Payment is confirmed through the PhonePe Order Status API before the invoice is marked paid. INR only."
+  },
+  "support": {
+    "homepage": "https://www.phonepe.com/business-solutions/payment-gateway/",
+    "docs_url": "https://developer.phonepe.com/"
+  },
+  "authors": [
+    {
+      "name": "Hostgrow",
+      "homepage": "https://hostgrow.in/"
+    }
+  ]
+}
